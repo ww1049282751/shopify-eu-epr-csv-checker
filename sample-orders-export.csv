@@ -1,0 +1,11 @@
+Name,Financial Status,Fulfillment Status,Created at,Shipping Country,Lineitem quantity,Lineitem sku,Lineitem requires shipping
+#1001,paid,fulfilled,2026-11-12 10:15:00 +0100,DE,1,CANDLE-200G,true
+#1001,,,,,2,REFILL-POUCH,true
+#1001,,,,,1,MATCHES-BOX,true
+#1002,refunded,fulfilled,2026-11-18 14:22:00 +0100,DE,2,CERAMIC-MUG,true
+#1003,paid,fulfilled,2026-12-02 09:05:00 +0100,FR,3,MATCHA-TIN-50G,true
+#1003,,,,,2,WHISK-BAMBOO,true
+#1004,paid,fulfilled,2026-12-05 16:40:00 +0100,AT,1,GIFT-BOX-SET,true
+#1004,,,,,1,DIGITAL-GIFT-CARD,false
+#1005,paid,unfulfilled,2026-12-10 12:00:00 +0100,DE,4,CANDLE-200G,true
+#1006,paid,fulfilled,2026-12-12 18:30:00 -0500,US,2,CANDLE-200G,true

@@ -1,0 +1,24 @@
+{
+  "name": "shopify-eu-epr-csv-checker",
+  "version": "1.0.0",
+  "description": "Zero-dependency offline CLI to fix Shopify orders_export.csv blank Shipping Country rows and summarize EU-27 orders/units for Germany LUCID & France CITEO EPR filing.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "shopify-eu-epr-csv-checker": "./check-shopify-eu-epr.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs",
+    "sample": "node check-shopify-eu-epr.mjs sample-orders-export.csv"
+  },
+  "keywords": [
+    "shopify",
+    "epr",
+    "lucid",
+    "citeo",
+    "ppwr",
+    "packaging",
+    "eu",
+    "csv"
+  ]
+}
