@@ -1,7 +1,7 @@
 {
   "name": "shopify-eu-epr-csv-checker",
-  "version": "1.0.0",
-  "description": "Zero-dependency offline CLI to fix Shopify orders_export.csv blank Shipping Country rows and summarize EU-27 orders/units for Germany LUCID & France CITEO EPR filing.",
+  "version": "0.2.0",
+  "description": "Zero-dependency offline CLI to audit Shopify, WooCommerce & Amazon EU CSV/TSV exports for EU-27 packaging EPR (DE LUCID, FR CITEO <10,000 UVC) and Reg. (EU) 2026/2859 1-tonne Authorised Representative thresholds.",
   "type": "module",
   "license": "MIT",
   "bin": {
@@ -9,14 +9,20 @@
   },
   "scripts": {
     "test": "node --test test.mjs",
-    "sample": "node check-shopify-eu-epr.mjs sample-orders-export.csv"
+    "sample": "node check-shopify-eu-epr.mjs sample-orders-export.csv",
+    "sample:woo": "node check-shopify-eu-epr.mjs samples/woocommerce-eu-orders.csv",
+    "sample:amazon": "node check-shopify-eu-epr.mjs samples/amazon-eu-orders.tsv"
   },
   "keywords": [
     "shopify",
+    "woocommerce",
+    "amazon-eu",
     "epr",
     "lucid",
     "citeo",
     "ppwr",
+    "reg-2026-2859",
+    "authorised-representative",
     "packaging",
     "eu",
     "csv"

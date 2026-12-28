@@ -1,0 +1,7 @@
+Order Number;Order Status;Shipping Country Code;SKU;Quantity;Order Date;Customer Email
+WC-2026-101;wc-completed;DE;JAR-100ML;2;2026-04-10;buyer-de@example.invalid
+WC-2026-101;;;BOX-REFILL;3;2026-04-10;buyer-de@example.invalid
+WC-2026-102;completed;FR;SERUM-50ML;4;2026-05-12;buyer-fr@example.invalid
+WC-2026-103;wc-refunded;AT;CANDLE-200G;1;2026-06-01;buyer-at@example.invalid
+WC-2026-104;cancelled;DE;JAR-100ML;5;2026-06-05;buyer-cancel@example.invalid
+WC-2026-105;completed;CH;JAR-100ML;2;2026-07-02;buyer-ch@example.invalid
